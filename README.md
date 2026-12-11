@@ -9,10 +9,10 @@ About me:
 - 💬 Ask me about comics, cars, tech, and software development.
 - ⚡ Fun fact: I'm usually hear cumbias while I'm driving.
 
-⏳ Year progress  [■■■■■■■■■■■■■■■■■■■■■■■■■■■■□□]  94.16 %
+⏳ Year progress  [■■■■■■■■■■■■■■■■■■■■■■■■■■■■□□]  94.44 %
 
 ![Mike's Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=mikemandev&langs_count=4&theme=dark_github)
 
 
 
-Last updated: 2026-12-10 2:58:1 pm
+Last updated: 2026-12-11 3:59:5 pm
